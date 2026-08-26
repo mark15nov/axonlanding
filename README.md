@@ -2,8 +2,6 @@
 
 Landing page oficial de **Axon** · Sistema de Inteligencia Empresarial.
 
-Una empresa de Grupo Lumatyx.
-
 ---
 
 ## Stack

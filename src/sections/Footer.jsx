@@ -11,10 +11,6 @@ export function Footer() {
               Sistema de Inteligencia Empresarial que conecta toda tu información,
               la analiza y activa instrucciones inteligentes en tiempo real.
             </p>
-            <div className="mt-6 font-mono text-[0.68rem] uppercase tracking-[0.2em] text-axon-chalk/45">
-              Una empresa de{' '}
-              <span className="text-axon-chalk/80">Grupo Lumatyx</span>
-            </div>
           </div>
 
           <FooterCol

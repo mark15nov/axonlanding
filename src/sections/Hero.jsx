@@ -55,10 +55,6 @@ export function Hero() {
           </div>
         </div>
       </div>
-
-      <div className="absolute bottom-6 right-6 md:bottom-8 md:right-10 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-axon-chalk/40 hidden md:block">
-        Una empresa de <span className="text-axon-chalk/70">Grupo Lumatyx</span>
-      </div>
     </section>
   )
 }
